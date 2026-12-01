@@ -67,6 +67,7 @@ export const profile = {
 //  authors: list in order; the one matching profile.citationName is bolded.
 //  status: 'published' | 'under-review' | 'ongoing'
 //  links: any of pdf, arxiv, openreview, code, slides, poster — leave '' to hide
+//  To hide the Papers section until you have a paper:  export const publications = []
 // ----------------------------------------------------------------------------
 export const publications = [
   {

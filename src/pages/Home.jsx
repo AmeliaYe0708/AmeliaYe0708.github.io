@@ -126,7 +126,11 @@ export default function Home() {
             to="/publications"
             title="Publications"
             count={`${publications.length + presentations.length}`}
-            description="Papers with the problem, my approach, results, and status, plus posters and talks."
+            description={
+              publications.length > 0
+                ? 'Papers with the problem, my approach, results, and status, plus posters and talks.'
+                : 'Posters and talks: what I presented, where, and when.'
+            }
           />
           <NavCard
             to="/projects"

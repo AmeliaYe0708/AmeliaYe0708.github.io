@@ -6,23 +6,30 @@ export default function Publications() {
   return (
     <>
       <PageHeader title="Publications" />
-      <SectionHeading id="papers">Papers</SectionHeading>
-      <div className="space-y-8">
-        {publications.map((p) => (
-          <EntryCard key={p.slug} {...publicationCard(p)} />
-        ))}
-      </div>
+      <div className="space-y-16">
+        {/* Each section is hidden while its list in content.js is empty. */}
+        {publications.length > 0 && (
+          <section>
+            <SectionHeading id="papers">Papers</SectionHeading>
+            <div className="space-y-8">
+              {publications.map((p) => (
+                <EntryCard key={p.slug} {...publicationCard(p)} />
+              ))}
+            </div>
+          </section>
+        )}
 
-      {presentations.length > 0 && (
-        <section className="mt-16">
-          <SectionHeading id="posters-talks">Posters &amp; Talks</SectionHeading>
-          <div className="space-y-8">
-            {presentations.map((t) => (
-              <EntryCard key={t.slug} {...presentationCard(t)} />
-            ))}
-          </div>
-        </section>
-      )}
+        {presentations.length > 0 && (
+          <section>
+            <SectionHeading id="posters-talks">Posters &amp; Talks</SectionHeading>
+            <div className="space-y-8">
+              {presentations.map((t) => (
+                <EntryCard key={t.slug} {...presentationCard(t)} />
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
     </>
   )
 }
