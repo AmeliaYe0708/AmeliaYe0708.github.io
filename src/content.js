@@ -69,29 +69,7 @@ export const profile = {
 //  links: any of pdf, arxiv, openreview, code, slides, poster — leave '' to hide
 //  To hide the Papers section until you have a paper:  export const publications = []
 // ----------------------------------------------------------------------------
-export const publications = [
-  {
-    slug: 'publication-1',
-    title: '[Publication Title 1]',
-    authors: ['[A. Author]', '[Y. Name]', '[C. Author]'],
-    venue: '[arXiv]',
-    year: '[2026]',
-    status: 'published',
-    problem: '[What problem does this paper address, and why is it hard or important?]',
-    approach: '[What did YOU do? Methods, systems built, experiments run.]',
-    results: '[Concrete outcomes: numbers, findings, artifacts, your specific contributions.]',
-    links: { arxiv: '', openreview: '', code: '' },
-    files: [],
-  },
-  {
-    slug: 'publication-2',
-    title: '[Publication Title 2]',
-    year: '2026',
-    status: 'ongoing',
-    problem: '[What problem does this paper address?]',
-    approach: '[What did you do?]',
-  }
-]
+export const publications = []
 
 // ----------------------------------------------------------------------------
 //  POSTERS & TALKS  (shown on the Publications page, below the papers)
