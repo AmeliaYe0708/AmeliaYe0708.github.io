@@ -52,6 +52,7 @@ const linkLabels = {
   video: ['Video', 'external'],
   website: ['Website', 'external'],
   wiki: ['Wiki', 'external'],
+  agent: ['Try the agent', 'external'],
   poster: ['Poster', 'file'],
 }
 
