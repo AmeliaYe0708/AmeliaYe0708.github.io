@@ -69,29 +69,7 @@ export const profile = {
 //  links: any of pdf, arxiv, openreview, code, slides, poster — leave '' to hide
 //  To hide the Papers section until you have a paper:  export const publications = []
 // ----------------------------------------------------------------------------
-export const publications = [
-  {
-    slug: 'publication-1',
-    title: '[Publication Title 1]',
-    authors: ['[A. Author]', '[Y. Name]', '[C. Author]'],
-    venue: '[arXiv]',
-    year: '[2026]',
-    status: 'published',
-    problem: '[What problem does this paper address, and why is it hard or important?]',
-    approach: '[What did YOU do? Methods, systems built, experiments run.]',
-    results: '[Concrete outcomes: numbers, findings, artifacts, your specific contributions.]',
-    links: { arxiv: '', openreview: '', code: '' },
-    files: [],
-  },
-  {
-    slug: 'publication-2',
-    title: '[Publication Title 2]',
-    year: '2026',
-    status: 'ongoing',
-    problem: '[What problem does this paper address?]',
-    approach: '[What did you do?]',
-  }
-]
+export const publications = []
 
 // ----------------------------------------------------------------------------
 //  POSTERS & TALKS  (shown on the Publications page, below the papers)
@@ -146,7 +124,7 @@ export const presentations = [
 
 // ----------------------------------------------------------------------------
 //  PROJECTS  (course projects, shown on the Projects page)
-//  links: any of report, code, slides, website, wiki — leave '' to hide
+//  links: any of report, code, slides, website, wiki, agent — leave '' to hide
 //  files: PDFs, PowerPoints, and pictures
 // ----------------------------------------------------------------------------
 export const projects = [
@@ -167,14 +145,21 @@ export const projects = [
     ],
   },
   {
-    slug: 'project-2',
-    title: '[Course Project Title 2]',
-    course: '[COURSE 202: Course Name]',
-    term: '[Spring 2026]',
-    problem: '[What problem did the project tackle?]',
-    contributions: '[What did you do?]',
-    conclusions: '[What did you conclude?]',
-    files: [],
+    slug: 'jianxiaodao',
+    // Working title: rename when you've decided.
+    title: 'Jianxiaodao (践小导): An AI Advisor for Planning Student Social-Practice Projects',
+    problem:
+      'Student teams planning social-practice projects often pick a familiar topic without a clear angle, and leave their methods, itinerary, intended outcomes, and safety arrangements vague. A general-purpose chatbot tends to write the plan for them instead of helping them sharpen their own.',
+    contributions:
+      'Built a Coze chatflow on Doubao 2.0 Lite that takes a team through six sections (differentiation, core research question, evidence and methods, itinerary fit, outcome use, and safety and compliance), each in its own loop with an independent advisor prompt. Every turn gives one concrete suggestion and one follow-up question, saves the answer word for word, and updates a section document that keeps what the team confirmed apart from the advisor\'s suggestions. At the end it checks the six documents, retrieves comparable cases from a knowledge base, and produces a 100-point diagnosis card: five dimensions of 20 points each, citing the team\'s own words, plus two priority improvements.',
+    links: { agent: 'https://www.xiaoda.tsinghua.edu.cn/square?centerCategory=101' },
+    files: [
+      {
+        label: 'Coze workflow export (.zip)',
+        file: 'files/jianxiaodao-workflow.zip',
+        preview: 'files/jianxiaodao-workflow.svg',
+      },
+    ],
   },
   {
     slug: 'project-3',
